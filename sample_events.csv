@@ -1,5 +1,5 @@
 summary,date,start_time,end_time,duration,location,video_call,timezone,attendees,attachments,reminders,reminder_message,notes,description
-Planning Meeting,2026-09-01,09:00,10:00,,Main Office,https://meet.example.com/room,America/New_York,Alice Doe <alice@example.com>|bob@example.com,https://docs.example.com/agenda.pdf|https://files.example.com/brief.pdf,30;1h,Bring deck,Discuss roadmap,Quarterly launch planning
+Planning Meeting,2026-09-01,09:00,10:00,,Main Office,https://meet.example.com/room,America/New_York,Alice Doe <alice@example.com>|bob@example.com,https://docs.example.com/agenda.pdf|https://files.example.com/brief.pdf,30m|1h,Bring deck,Discuss roadmap,Quarterly launch planning
 Virtual Sync,2026-09-03,14:30,15:15,,Remote,https://video.example.com/team,Europe/London,charlie@example.com|Dana Smith <dana@example.com>,,,Don't forget status update,Weekly check-in,
 All Hands,2026-09-05,,,,Conference Hall,,,,,,,"Reminder for company-wide meeting",Company-wide announcements
 Workshop,2026-09-06,08:45,,2h,Innovation Lab,,America/Los_Angeles,erin@example.com,,15m,,Prep prototypes,Prototype deep dive

@@ -62,11 +62,11 @@ Every row becomes a VEVENT. The parser is case-insensitive and accepts the follo
 | Timezone override | `timezone`, `time_zone`, `tz` | Per-event timezone, otherwise falls back to CLI `-z`. |
 | Location | `location`, `room`, `place`, `address` | Emits `LOCATION`. |
 | Video/URL | `video`, `video_call`, `meeting_url`, `meeting_link`, `url` | Emits `URL`. |
-| Attendees | `attendee`, `attendees`, `participant`, `participants`, `guest`, `guests` | Separate with `|`, `;`, or newlines. Supports `Name <email>` syntax. |
-| Attachments | `attachment`, `attachments`, `file`, `files` | Separate with `|`, `;`, or newlines. |
+| Attendees | `attendee`, `attendees`, `participant`, `participants`, `guest`, `guests` | Separate with `\|`, `;`, or newlines. Supports `Name <email>` syntax. |
+| Attachments | `attachment`, `attachments`, `file`, `files` | Separate with `\|`, `;`, or newlines. |
 | Description | `description`, `details` | Emits `DESCRIPTION`. |
 | Notes/comment | `note`, `notes`, `comment`, `comments` | Emits `COMMENT`. |
-| Reminders | `reminder`, `reminders`, `alert`, `alerts`, `reminder_minutes` | Multiple offsets allowed (`15m|1h`). |
+| Reminders | `reminder`, `reminders`, `alert`, `alerts`, `reminder_minutes` | Separate multiple offsets with `\|` (`15m|1h`). |
 | Reminder text | `reminder_message`, `reminder_text` | Defaults to summary if omitted. |
 
 Timed events must include a start time plus either an end time **or** a duration; otherwise the row is turned into an all-day event. All-day rows ignore timezones entirely.

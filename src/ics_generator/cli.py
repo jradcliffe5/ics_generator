@@ -442,7 +442,7 @@ def parse_reminders(value: object) -> List[int]:
     if isinstance(value, (int, float)):
         tokens = [str(value)]
     else:
-        tokens = parse_multi_value(value, separators=(",", ";", "|", "\n"))
+        tokens = parse_multi_value(value, separators=("|",))
         if not tokens:
             text = str(value).strip()
             tokens = [text] if text else []
