@@ -66,7 +66,7 @@ Every row becomes a VEVENT. The parser is case-insensitive and accepts the follo
 | Attachments | `attachment`, `attachments`, `file`, `files` | Separate with `\|`, `;`, or newlines. |
 | Description | `description`, `details` | Emits `DESCRIPTION`. |
 | Notes/comment | `note`, `notes`, `comment`, `comments` | Emits `COMMENT`. |
-| Reminders | `reminder`, `reminders`, `alert`, `alerts`, `reminder_minutes` | Separate multiple offsets with `\|` (`15m|1h`). |
+| Reminders | `reminder`, `reminders`, `alert`, `alerts`, `reminder_minutes` | Separate multiple offsets with `\|` (`15m\|1h`). |
 | Reminder text | `reminder_message`, `reminder_text` | Defaults to summary if omitted. |
 
 Timed events must include a start time plus either an end time **or** a duration; otherwise the row is turned into an all-day event. All-day rows ignore timezones entirely.
